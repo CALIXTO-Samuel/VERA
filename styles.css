@@ -25,3 +25,11 @@
 .playground-footnote{margin:18px 0 0;color:#819d98;font-size:10px;line-height:1.8}
 @media(max-width:760px){.playground-layout{grid-template-columns:1fr}.playground-canopy{min-height:370px}.playground-features{grid-template-columns:1fr 1fr}.playground-energy{grid-template-columns:1fr}}
 @media(max-width:440px){.playground-features{grid-template-columns:1fr}.canopy-roof{margin-top:38px}}
+
+/* Imagem do espaço comunitário — área reservada */
+.playground-image-slot{margin:42px 0 0}
+.image-placeholder{min-height:300px;aspect-ratio:16/7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:1px dashed #42656a;background:linear-gradient(135deg,#102a31,#0c222a);text-align:center;padding:28px}
+.image-placeholder span{font:8px var(--mono);letter-spacing:.16em;color:#85bdb0}
+.image-placeholder p{max-width:430px;margin:0;color:#8fa9a5;font-size:12px;line-height:1.8}
+.playground-image-slot figcaption{margin-top:9px;color:#7f9995;font-size:10px;line-height:1.7}
+@media(max-width:760px){.image-placeholder{min-height:210px;aspect-ratio:4/3}}
