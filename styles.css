@@ -33,3 +33,30 @@
 .vera-flow{grid-template-columns:repeat(4,1fr)}
 @media(max-width:760px){.hero-project-image{width:100%}.hero-project-image img{aspect-ratio:4/3}.vera-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:430px){.vera-flow{grid-template-columns:1fr}}
+
+
+/* Quiosque comunitário — seção independente */
+.kiosk{background:#0d252d}
+.kiosk-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;margin-top:48px;align-items:stretch}
+.kiosk-photo{min-width:0}
+.kiosk-photo-frame{min-height:430px;height:100%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:30px;border:1px dashed #5b9187;background:radial-gradient(ellipse at 50% 45%,#1a4145,#0a1b23 72%);text-align:center;color:#dcece5}
+.kiosk-photo-frame:before,.kiosk-photo-frame:after{content:"";position:absolute;width:34px;height:34px;border-color:#6bb9a8;border-style:solid;opacity:.65}
+.kiosk-photo-frame:before{top:15px;left:15px;border-width:1px 0 0 1px}
+.kiosk-photo-frame:after{right:15px;bottom:15px;border-width:0 1px 1px 0}
+.photo-mark,.kiosk-label{font:8px var(--mono);letter-spacing:.14em;color:var(--aqua)}
+.photo-icon{width:54px;height:54px;display:grid;place-items:center;border:1px solid #5b9b8d;border-radius:50%;font:300 32px var(--sans);color:var(--aqua)}
+.kiosk-photo-frame b{font:600 17px var(--display)}
+.kiosk-photo-frame small{font:8px var(--mono);letter-spacing:.13em;color:#7fa49d}
+.kiosk-photo-caption{margin:10px 0 0;color:#829f99;font-size:10px}
+.kiosk-details{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kiosk-spec{padding:20px;border:1px solid #2b4c53;background:#102b34}
+.kiosk-spec h3{margin:10px 0 7px;font:700 17px var(--display)}
+.kiosk-spec p{margin:0;color:#a3b9b5;font-size:11px;line-height:1.8}
+.kiosk-height{grid-column:1/-1;background:linear-gradient(120deg,#173d3d,#102b34);border-color:#477c70}
+.kiosk-height strong{display:block;margin:8px 0 3px;color:var(--aqua);font:800 clamp(32px,4vw,48px)/1.1 var(--display);letter-spacing:-.05em}
+.kiosk-note{display:flex;gap:14px;margin-top:18px;padding:19px 22px;background:#29271f;border-left:2px solid var(--sand)}
+.kiosk-note>span{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border:1px solid var(--sand);border-radius:50%;color:var(--sand);font:12px var(--mono)}
+.kiosk-note p{margin:0;color:#c9c1ac;font-size:11px;line-height:1.85}
+.kiosk-note b{color:#f0dfb9}
+@media(max-width:760px){.kiosk-layout{grid-template-columns:1fr}.kiosk-photo-frame{min-height:320px}.kiosk-details{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){.kiosk-details{grid-template-columns:1fr}.kiosk-height{grid-column:auto}.kiosk-photo-frame{min-height:260px}}
